@@ -11,8 +11,8 @@ INSERT {
 }  
 WHERE { 
 	?s a dcat:Distribution .
-	?s dcterms:format ?fmt .
 	?s dcat:downloadURL ?url .
+	OPTIONAL { ?s dcterms:format ?fmt }
 	VALUES ?newfmt { "geojson" "shp" }
 	FILTER (STRENDS(STR(?url), ?newfmt )) 
 }
