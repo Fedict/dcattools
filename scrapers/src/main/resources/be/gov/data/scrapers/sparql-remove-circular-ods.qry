@@ -1,0 +1,27 @@
+# Remove 'circular' reference in distribution
+
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+
+DELETE {
+	?s dcat:distribution ?iri .
+	?iri a dcat:Distribution .
+	?iri ?rel ?iri .
+	?iri ?p ?o
+}
+INSERT {
+	?s dcat:distribution ?newiri .
+	?newiri a dcat:Distribution .
+	?newiri ?rel ?iri .
+	?newiri ?p ?o
+}
+WHERE {
+	?s dcat:distribution ?iri .
+	?iri a dcat:Distribution .
+	?iri ?rel ?iri .
+	?iri ?p ?o
+	BIND (IRI
+			(CONCAT(STR(?iri), "#dist")) 
+		as ?newiri)
+    VALUES ?rel { dcat:landingPage dcat:accessURL dcat:downloadURL }
+	FILTER (! STRENDS(STR(?iri), '#'))
+}

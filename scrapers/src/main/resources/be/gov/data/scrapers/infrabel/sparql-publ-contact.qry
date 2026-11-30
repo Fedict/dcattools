@@ -4,13 +4,11 @@ PREFIX dcat: <http://www.w3.org/ns/dcat#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 
 DELETE 
-	{	?dataset dcterms:publisher ?pub .
-		?pub ?p ?o }
+	{	?dataset dcterms:publisher ?pub  }
 INSERT
 	{ 	?dataset dcat:contactPoint <http://data.gov.be/org/infrabel/contact> .
 		?dataset dcterms:publisher <https://org.belgif.be/id/CbeRegisteredEntity/0869763267> }
 WHERE
 	{ 	?dataset a dcat:Dataset .
-		OPTIONAL { ?dataset dcterms:publisher ?pub .
-					?pub ?p ?o } 
+		OPTIONAL { ?dataset dcterms:publisher ?pub } 
 	}

@@ -1,0 +1,23 @@
+# Make creator / contributor a member organization
+
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX org: <http://www.w3.org/ns/org#>
+
+DELETE { 
+	?s ?rel ?uri .
+	?uri ?p ?o
+}
+INSERT {
+	?s ?rel ?member .
+	?member ?p ?o .
+	?member org:memberOf <https://org.belgif.be/id/CbeRegisteredEntity/0869763267>
+}
+WHERE {	
+	?s ?rel ?uri .
+	?uri ?p ?o
+	VALUES ?rel { dcterms:creator dcterms:contributor }
+	BIND (IRI
+			(CONCAT("https://org.belgif.be/id/CbeRegisteredEntity/0869763267#", SHA1(STR(?uri)))
+		) as ?member)
+}
