@@ -5,7 +5,7 @@
 
 
 <http://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CGA>
-	skos:prefLabel "Service Public Wallonie - onditions générales d'accès à l'obtention d'une copie numérique des données géographiques numériques" ;
+	skos:prefLabel "Service Public Wallonie - Conditions générales d'accès à l'obtention d'une copie numérique des données géographiques numériques" ;
 	skos:altLabel <https://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CGA.pdf>,
 				<http://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CGA.pdf> .
 
