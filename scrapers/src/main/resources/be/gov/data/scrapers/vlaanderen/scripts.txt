@@ -123,5 +123,5 @@ sparql-shacl-classes.qry
 sparql-shacl-skos.qry
 data-standards-support.ttl
 data-shacl-hvdcat-support.ttl
-vlaanderen/data-license-hvd.ttl
+data-license-hvd.ttl
 sparql-remove-orphans.qry

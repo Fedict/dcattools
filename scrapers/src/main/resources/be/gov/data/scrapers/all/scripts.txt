@@ -7,3 +7,4 @@ all/sparql-datestamp.qry
 all/sparql-theme-sport.qry
 all/clear-empty.txt
 sparql-remove-orphans.qry
+data-license-hvd.ttl
