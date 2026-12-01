@@ -3,6 +3,22 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
+
+<http://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CGA>
+	skos:prefLabel "Service Public Wallonie - onditions générales d'accès à l'obtention d'une copie numérique des données géographiques numériques" ;
+	skos:altLabel <https://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CGA.pdf>,
+				<http://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CGA.pdf> .
+
+<http://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CGU>
+	skos:prefLabel "Service Public Wallonie - Conditions générales d'utilisation des données géographiques numériques" ;
+	skos:altLabel <https://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CGU.pdf>,
+				<http://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CGU.pdf> .
+
+<http://geoportail.wallonie.be/files/documents/ConditionsSPW/LicServicesSPW>
+	skos:prefLabel "Service Public Wallonie - Conditions d'accès et d'utilisation des services web géographiques de visualisation" ;
+	skos:altLabel <https://geoportail.wallonie.be/files/documents/ConditionsSPW/LicServicesSPW.pdf>,
+			<http://geoportail.wallonie.be/files/documents/ConditionsSPW/LicServicesSPW.pdf> .
+
 <http://publications.europa.eu/resource/authority/licence/OGL_3_0>
 	skos:prefLabel "Open Government Licence v3" ;
 	skos:altLabel <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> .

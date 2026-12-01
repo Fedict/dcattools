@@ -4,7 +4,8 @@ PREFIX dcat: <http://www.w3.org/ns/dcat#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 
 DELETE { 
-	?s dcterms:format ?fmt 
+	?s dcterms:format ?fmt .
+	?s dcat:mediaType ?mt
 }
 INSERT { 
 	?s dcterms:format ?newfmt 
@@ -13,6 +14,7 @@ WHERE {
 	?s a dcat:Distribution .
 	?s dcat:downloadURL ?url .
 	OPTIONAL { ?s dcterms:format ?fmt }
+	OPTIONAL { ?s dcat:mediaType ?mt }
 	VALUES ?newfmt { "geojson" "shp" }
 	FILTER (STRENDS(STR(?url), ?newfmt )) 
 }
