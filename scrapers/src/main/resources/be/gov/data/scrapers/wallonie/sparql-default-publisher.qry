@@ -1,0 +1,12 @@
+# Add default publisher if none is set
+
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+INSERT {
+	?s dcterms:publisher <https://org.belgif.be/id/CbeRegisteredEntity/0568575002> .
+}
+WHERE { 	
+	?s a dcat:Dataset
+	FILTER NOT EXISTS { ?s dcterms:publisher ?p } 
+}

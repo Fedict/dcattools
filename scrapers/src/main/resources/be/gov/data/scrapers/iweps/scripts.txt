@@ -24,6 +24,7 @@ sparql-clear-skos.qry
 sparql-delete-label-empty.qry
 sparql-title-to-desc.qry
 iweps/sparql-fix-mailto.qry
+sparql-remove-catalog.qry
 sparql-strip-html.qry
 data-shacl-support.ttl
 sparql-dataset-stat.qry
