@@ -7,6 +7,7 @@ sparql-remove-circular-ods.qry
 data-license.ttl
 sparql-map-license-ods.qry
 infrabel/sparql-license-dataset.qry
+infrabel/sparql-license-cc.qry
 infrabel/sparql-delete-rights.qry
 infrabel/sparql-creator-member.qry
 infrabel/data-publ-contact.ttl
