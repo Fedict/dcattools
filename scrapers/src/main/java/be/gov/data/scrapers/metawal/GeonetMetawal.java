@@ -56,10 +56,15 @@ public class GeonetMetawal extends Dcat {
 			Page page = cache.retrievePage(url).get("all");
 			// remove CSW service xml
 			String content = page.getContent();
+			if (content.contains("<!--Error occurred")) {
+				LOG.warn("Error in {}", url);
+			}
 			content = content.replaceAll("<csw:[^>]+>", "")
 							.replaceAll("</csw:[^>]+>", "")
+							.replaceAll("<!--[^>]+>", "")
 							.replaceAll("</rdf:RDF>[^<]*<rdf:RDF [^>]+>", "")
-							.replaceAll(">\\w[^>]+</foaf:Document>", "/>");
+							.replaceAll("</rdf:Description>[^<]*<rdf:RDF [^>]+>", "</rdf:Description>");
+			//			.replaceAll(">\\w[^>]+</foaf:Document>", "/>");
 			
 			try (InputStream in = new ByteArrayInputStream(content.getBytes(StandardCharsets.UTF_8))) {
 				store.add(in, RDFFormat.RDFXML);
