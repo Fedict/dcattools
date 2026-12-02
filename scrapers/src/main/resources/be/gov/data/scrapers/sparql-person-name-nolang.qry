@@ -1,0 +1,16 @@
+# Use language neutral name for persons
+
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+DELETE {
+	?s foaf:name ?langname .
+}
+INSERT {
+	?s foaf:name ?name 
+}
+WHERE { 
+	?s a foaf:Person .
+	?s foaf:name ?langname .
+	BIND (STR(?langname) AS ?name)
+	FILTER (LANG(?langname) != "")
+}

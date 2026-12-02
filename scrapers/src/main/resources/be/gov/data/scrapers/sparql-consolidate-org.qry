@@ -1,4 +1,4 @@
-# Consolidate organizations, use 1 URI instead of different blank nodes / genid
+# Consolidate organizations by English name, use 1 URI instead of different blank nodes / genid
 
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 
