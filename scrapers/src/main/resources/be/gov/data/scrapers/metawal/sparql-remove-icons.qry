@@ -4,7 +4,8 @@ PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 
 DELETE { 
 	?s ?rel ?icon .
-	?icon a ?cl }
+	?icon a ?cl 
+}
 WHERE {
 	?s ?rel ?icon 
 	VALUES ?rel { foaf:page foaf:logo }

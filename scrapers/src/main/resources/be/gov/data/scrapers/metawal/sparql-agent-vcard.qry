@@ -1,6 +1,7 @@
 # Use FOAF to describe agent instead of vCard
 
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX geodcatap: <http://data.europa.eu/930/>
 PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
 
 DELETE  {
@@ -15,7 +16,7 @@ INSERT {
 	?s foaf:mbox ?mbox 
 }
 WHERE {	
-	?s a foaf:Agent .
+	?d geodcatap:custodian ?s .
 	?s a vcard:Organization .
 	OPTIONAL { ?s vcard:hasEmail ?mbox }
 	OPTIONAL { ?s vcard:org ?org .
