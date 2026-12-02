@@ -14,49 +14,47 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
 
-INSERT 
-	{ ?o a ?class }
-WHERE 
-	{
-		?s ?rel ?o .
-		FILTER NOT EXISTS { ?o a ?class }
-		VALUES (?rel ?class) { 
-			( dcat:accessURL rdfs:Resource )
-			( dcat:downloadURL rdfs:Resource )
-			( dcterms:license dcterms:LicenseDocument )
-			( dcterms:publisher foaf:Agent )
-			( dcterms:creator foaf:Agent )
-			( dcterms:contributor foaf:Agent )
-			( dcterms:accrualPeriodicity dcterms:Frequency )
-			( dcterms:license dcterms:LicenseDocument )
-			( dcterms:rights dcterms:RightsStatement )
-			( dcterms:spatial dcterms:Location )
-			( dcat:accessService dcat:DataService )
-			( dcat:inSeries dcat:DatasetSeries )
-			( dcterms:format dcterms:MediaTypeOrExtent )
-			( dcat:compressFormat dcterms:MediaType )
-			( dcat:landingPage foaf:Document )
-			( dcat:mediaType dcterms:MediaType )
-			( foaf:page foaf:Document )
-			( foaf:homepage foaf:Document )
-			( dcat:servesDataset dcat:Dataset )
-			( dcterms:conformsTo dcterms:Standard )
-			( dcterms:temporal dcterms:PeriodOfTime )
-			( dcat:contactPoint vcard:Kind )
-			( dcterms:type skos:Concept )
-			( dcat:theme skos:Concept )
-			( dcat:themeTaxonomy skos:ConceptScheme )
-			( adms:identifier adms:Identifier )
-			( adms:status skos:Concept )
-			( org:memberOf foaf:Agent )
-			( prov:agent foaf:Agent )
-			( geodcatap:custodian foaf:Agent )
-			( geodcatap:distributor foaf:Agent )
-			( geodcatap:originator foaf:Agent )
-			( geodcatap:processor foaf:Agent )
-			( mobilitydcatap:mobilityDataStandard mobilitydcatap:MobilityDataStandard )
-			( dcatap:applicableLegislation eli:LegalResource )
-		}
+INSERT { 
+	?o a ?class 
+}
+WHERE {
+	?s ?rel ?o .
+	FILTER NOT EXISTS { ?o a ?class }
+	VALUES (?rel ?class) { 
+		( dcterms:license dcterms:LicenseDocument )
+		( dcterms:publisher foaf:Agent )
+		( dcterms:creator foaf:Agent )
+		( dcterms:contributor foaf:Agent )
+		( dcterms:accrualPeriodicity dcterms:Frequency )
+		( dcterms:license dcterms:LicenseDocument )
+		( dcterms:rights dcterms:RightsStatement )
+		( dcterms:spatial dcterms:Location )
+		( dcat:accessService dcat:DataService )
+		( dcat:inSeries dcat:DatasetSeries )
+		( dcterms:format dcterms:MediaTypeOrExtent )
+		( dcat:compressFormat dcterms:MediaType )
+		( dcat:landingPage foaf:Document )
+		( dcat:mediaType dcterms:MediaType )
+		( foaf:page foaf:Document )
+		( foaf:homepage foaf:Document )
+		( dcat:servesDataset dcat:Dataset )
+		( dcterms:conformsTo dcterms:Standard )
+		( dcterms:temporal dcterms:PeriodOfTime )
+		( dcat:contactPoint vcard:Kind )
+		( dcterms:type skos:Concept )
+		( dcat:theme skos:Concept )
+		( dcat:themeTaxonomy skos:ConceptScheme )
+		( adms:identifier adms:Identifier )
+		( adms:status skos:Concept )
+		( org:memberOf foaf:Agent )
+		( prov:agent foaf:Agent )
+		( geodcatap:custodian foaf:Agent )
+		( geodcatap:distributor foaf:Agent )
+		( geodcatap:originator foaf:Agent )
+		( geodcatap:processor foaf:Agent )
+		( mobilitydcatap:mobilityDataStandard mobilitydcatap:MobilityDataStandard )
+		( dcatap:applicableLegislation eli:LegalResource )
 	}
+}
 
 

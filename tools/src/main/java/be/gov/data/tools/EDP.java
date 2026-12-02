@@ -773,8 +773,8 @@ public class EDP {
 		writeReferences(w, con, uri, DCAT.COMPRESS_FORMAT, "dcat:compressFormat");
 		writeReferences(w, con, uri, DCAT.PACKAGE_FORMAT, "dcat:packageFormat");
 
-		writeReferences(w, con, uri, DCAT.ACCESS_URL, "dcat:accessURL", "foaf:Document", false);
-		writeReferences(w, con, uri, DCAT.DOWNLOAD_URL, "dcat:downloadURL", "foaf:Document", false);
+		writeReferences(w, con, uri, DCAT.ACCESS_URL, "dcat:accessURL");
+		writeReferences(w, con, uri, DCAT.DOWNLOAD_URL, "dcat:downloadURL");
 
 		writeAccessService(w, con, uri); 
 		
