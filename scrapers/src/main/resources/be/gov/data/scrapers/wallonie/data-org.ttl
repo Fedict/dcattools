@@ -1,5 +1,8 @@
+# Data for mapping organizations
+
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix org: <http://www.w3.org/ns/org#>
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix admsp: <http://purl.org/adms/publishertype/> .
 
@@ -98,12 +101,14 @@
 
 <https://org.belgif.be/id/CbeEstablishmentUnit/2274368601>
 	a foaf:Organization ;
+	org:memberOf <https://org.belgif.be/id/CbeRegisteredEntity/0316381138> ;
 	dcterms:type admsp:RegionalAuthority ;
 	skos:prefLabel "SPW-MI Mobilité et Infrastructures"@fr ;
 	skos:altLabel "wallonie-dgo1"@fr, "SPW-MI & Telraam" .
 
 <https://org.belgif.be/id/CbeEstablishmentUnit/2225118335>
 	a foaf:Organization ;
+	org:memberOf <https://org.belgif.be/id/CbeRegisteredEntity/0316381138> ;
 	dcterms:type admsp:RegionalAuthority ;
 	skos:prefLabel "SPW-ARNE Agriculture, RN et Environnement"@fr,
 					"ÖDW Landwirtschaft, Naturschätze und Umwelt"@de ;
@@ -118,6 +123,7 @@
 
 <https://org.belgif.be/id/CbeEstablishmentUnit/2204325790>
 	a foaf:Organization ;
+	org:memberOf <https://org.belgif.be/id/CbeRegisteredEntity/0316381138> ;
 	dcterms:type admsp:RegionalAuthority ;
 	skos:prefLabel "SPW-EER Economie, Emploi, Recherche"@fr, "ÖDW Wirtschaft, Beschäftigung, Forschung"@de ;
 	skos:altLabel "Service Public de Wallonie - Ecomie, Emploi, Recherche",

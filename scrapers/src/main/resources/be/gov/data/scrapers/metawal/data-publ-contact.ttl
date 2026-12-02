@@ -15,6 +15,7 @@
 
 <https://org.belgif.be/id/CbeEstablishmentUnit/2204322327> 
 	a foaf:Organization ;
+	org:memberOf <https://org.belgif.be/id/CbeRegisteredEntity/0316381138> ;
 	dcterms:type admsp:RegionalAuthority ;
 	foaf:name "SPW-SG Secrétariat général"@fr ;
 	foaf:homepage <https://spw.wallonie.be/administrations/service-public-de-wallonie/spw-secretariat-general> .

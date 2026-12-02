@@ -3,12 +3,11 @@
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX dcat: <http://www.w3.org/ns/dcat#>
 
-INSERT 
-	{ 	?s dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> }
-WHERE
-	{	?s a ?cl
-		VALUES ?cl { dcat:Dataset dcat:DataService }
-		FILTER NOT EXISTS { 
-			?s dcterms:accessRights ?rights
-		}
-	}
+INSERT { 	
+	?s dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> 
+}
+WHERE {	
+	?s a ?cl
+	VALUES ?cl { dcat:Dataset dcat:DataService }
+	FILTER NOT EXISTS { ?s dcterms:accessRights ?rights }
+}

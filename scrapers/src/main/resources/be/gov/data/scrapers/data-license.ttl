@@ -3,7 +3,6 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-
 <http://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CGA>
 	skos:prefLabel "Service Public Wallonie - Conditions générales d'accès à l'obtention d'une copie numérique des données géographiques numériques" ;
 	skos:altLabel <https://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CGA.pdf>,

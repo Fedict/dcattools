@@ -1,0 +1,52 @@
+# Data for mapping organizations
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix org: <http://www.w3.org/ns/org#>
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix admsp: <http://purl.org/adms/publishertype/> .
+
+<https://org.belgif.be/id/CbeEstablishmentUnit/2274368601>
+	a foaf:Organization ;
+	org:memberOf <https://org.belgif.be/id/CbeRegisteredEntity/0316381138> ;
+	dcterms:type admsp:RegionalAuthority ;
+	skos:prefLabel "SPW-MI Mobilité et Infrastructures"@fr ;
+	skos:altLabel "wallonie-dgo1"@fr, "SPW-MI & Telraam" .
+
+<https://org.belgif.be/id/CbeEstablishmentUnit/2225118335>
+	a foaf:Organization ;
+	org:memberOf <https://org.belgif.be/id/CbeRegisteredEntity/0316381138> ;
+	dcterms:type admsp:RegionalAuthority ;
+	skos:prefLabel "SPW-ARNE Agriculture, RN et Environnement"@fr,
+					"ÖDW Landwirtschaft, Naturschätze und Umwelt"@de ;
+	skos:altLabel "SPW ARNE", "SPW ARNE"@fr .
+
+<https://org.belgif.be/id/CbeRegisteredEntity/0316381138>
+	a foaf:Organization ;
+	dcterms:type admsp:RegionalAuthority ;
+	skos:prefLabel "Waalse Overheidsdienst"@nl, "Service public de Wallonie"@fr, 
+		"Öffentlicher Dienst der Wallonie"@de ;
+	skos:altLabel "Service public de Wallonie (SPW) ", "Service Public de Wallonie (SPW)".
+
+<https://org.belgif.be/id/CbeEstablishmentUnit/2204325790>
+	a foaf:Organization ;
+	org:memberOf <https://org.belgif.be/id/CbeRegisteredEntity/0316381138> ;
+	dcterms:type admsp:RegionalAuthority ;
+	skos:prefLabel "SPW-EER Economie, Emploi, Recherche"@fr, "ÖDW Wirtschaft, Beschäftigung, Forschung"@de ;
+	skos:altLabel "Service Public de Wallonie - Ecomie, Emploi, Recherche",
+		"Service Public de Wallonie - Economie, Emploi, Recherche", "SPW EER",
+		"Service Public de Wallonie - Ecomie%2C Emploi%2C Recherche" .
+
+<https://org.belgif.be/id/CbeRegisteredEntity/0262172984>
+	a foaf:Organization ;
+	dcterms:type admsp:RegionalAuthority ;
+	skos:prefLabel "SPW CRA-W Centre wallon de Recherches agronomiques"@fr ;
+	skos:altLabel "Agromet",  .
+
+<https://org.belgif.be/id/CbeEstablishmentUnit/2204322327> 
+	a foaf:Organization ;
+	dcterms:type admsp:RegionalAuthority ;
+	org:memberOf <https://org.belgif.be/id/CbeRegisteredEntity/0316381138> ;
+	skos:prefLabel "SPW-SG Secrétariat général"@fr, "ÖDW Generalsekretariat"@de ;
+	skos:altLabel "Service public de Wallonie (SPW)", " Service public de Wallonie (SPW)",
+		" Service public de Wallonie (SPW) ", "Service Public de Wallonie (SPW)", "SPW".

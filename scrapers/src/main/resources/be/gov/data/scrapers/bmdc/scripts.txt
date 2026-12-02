@@ -38,7 +38,7 @@ sparql-consolidate-rights.qry
 sparql-access-to-download.qry
 bmdc/sparql-download-https.qry
 bmdc/sparql-gbif-https.qry
-bmdc/sparql-media-compress.qry
+sparql-media-compress-zip.qry
 sparql-dist-accessurl.qry
 sparql-conforms-legislation.qry
 sparql-conforms-eli.qry

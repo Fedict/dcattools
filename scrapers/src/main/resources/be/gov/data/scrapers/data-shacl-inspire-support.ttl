@@ -3162,6 +3162,12 @@
 	skos:inScheme <http://www.eionet.europa.eu/gemet/gemetThesaurus> ;
 	skos:prefLabel "traffic jam"@en , "verkeersopstopping"@nl , "encombrements"@fr , "Verkehrsstau"@de .
 
+<http://www.eionet.europa.eu/gemet/concept/8595>
+	a skos:Concept ;
+	skos:inScheme <http://www.eionet.europa.eu/gemet/gemetThesaurus> ;
+	skos:prefLabel "traffic monitoring"@en , "verkeersmeting"@nl , "surveillance du trafic"@fr , 
+				"Verkehrsüberwachung"@de .
+
 <http://www.eionet.europa.eu/gemet/concept/8596>
 	a skos:Concept ;
 	skos:inScheme <http://www.eionet.europa.eu/gemet/gemetThesaurus> ;

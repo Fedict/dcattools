@@ -21,6 +21,7 @@ sparql-theme-subject.qry
 sparql-dataservice-theme.qry
 metawal/sparql-fix-language.qry
 metawal/sparql-remove-icons.qry
+sparql-consolidate-rights.qry
 data-frequency.ttl
 sparql-map-frequency.qry
 sparql-geo-wallonie.qry
@@ -41,6 +42,7 @@ sparql-remove-catalogrecord.qry
 sparql-fix-datetype.qry
 sparql-map-standards.qry
 sparql-clear-skos.qry
+sparql-media-compress-zip.qry
 sparql-dataset-geo.qry
 data-shacl-support.ttl
 sparql-shacl-classes.qry
