@@ -5,22 +5,24 @@ PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX schema: <http://schema.org/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
-DELETE	{	?s ?p ?o }
-INSERT 	{	?s ?p ?dtype }
-WHERE	{
-			?s ?p ?o .
-			VALUES ?p {
-				schema:startDate schema:endDate
-				dcat:startDate dcat:endDate
-				dcterms:created dcterms:issued dcterms:modified
-			} .
-			BIND(
-				STRDT(STR(?o),
-					IF(STRLEN(STR(?o)) = 4, xsd:gYear,
-						IF(STRLEN(STR(?o)) = 10, xsd:date, 
-							xsd:dateTime)
-						)
-				) AS ?dtype
-			)
-			FILTER ( datatype(?o) = xsd:string )
+DELETE	{	
+	?s ?p ?o 
+}
+INSERT {
+	?s ?p ?dtype 
+}
+WHERE {
+	?s ?p ?o .
+	VALUES ?p {
+		schema:startDate schema:endDate
+		dcat:startDate dcat:endDate
+		dcterms:created dcterms:issued dcterms:modified
+	} .
+	BIND(
+		STRDT(STR(?o),
+			IF(STRLEN(STR(?o)) = 4, xsd:gYear,
+					IF(STRLEN(STR(?o)) = 10, xsd:date, xsd:dateTime))
+		) 
+		AS ?dtype)
+	FILTER ( datatype(?o) = xsd:string )
 }

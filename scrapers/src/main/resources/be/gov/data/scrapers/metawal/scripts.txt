@@ -12,7 +12,8 @@ data-media.ttl
 metawal/sparql-map-media.qry
 #sparql-map-media-srvc.qry
 sparql-clear-skos.qry
-metawal/sparql-fix-percenturl.qry
+metawal/sparql-url-brackets.qry
+metawal/sparql-url-doublehash.qry
 sparql-theme-subject.qry
 metawal/sparql-fix-language.qry
 metawal/sparql-remove-icons.qry
@@ -29,12 +30,14 @@ sparql-std-title.qry
 sparql-consolidate-std.qry
 metawal/sparql-page-legislation.qry
 metawal/data-standards.ttl
+sparql-remove-catalogrecord.qry
+sparql-date-type.qry
 sparql-map-standards.qry
 sparql-clear-skos.qry
+sparql-dataset-geo.qry
 data-shacl-support.ttl
 sparql-shacl-classes.qry
 sparql-shacl-skos.qry
-sparql-dataset-geo.qry
 data-shacl-inspire-support.ttl
 data-standards-support.ttl
 data-shacl-hvdcat-support.ttl
