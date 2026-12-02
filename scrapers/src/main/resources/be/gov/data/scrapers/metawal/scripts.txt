@@ -28,6 +28,7 @@ sparql-version.qry
 sparql-geotype-class.qry
 sparql-std-title.qry
 sparql-consolidate-std.qry
+sparql-consolidate-org.qry
 metawal/sparql-page-legislation.qry
 metawal/data-standards.ttl
 sparql-remove-catalogrecord.qry
