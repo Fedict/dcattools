@@ -4,15 +4,17 @@ PREFIX dcat: <http://www.w3.org/ns/dcat#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 
-DELETE
-	{	?s dcat:theme ?theme }
-INSERT
-	{ 	?s dcat:theme ?edp .
-		?s dcterms:subject ?theme }
-WHERE
-	{ 	
-		?s dcat:theme ?theme .
-		?edp skos:narrowMatch ?theme
-		FILTER (STRSTARTS(STR(?edp), "http://www.eionet.europa.eu") || STRSTARTS(STR(?edp), "http://inspire.ec.europa.eu"))
-		FILTER (!STRSTARTS(STR(?theme), "http://www.eionet.europa.eu") && !STRSTARTS(STR(?theme), "http://inspire.ec.europa.eu"))
-	}
+DELETE {	
+	?s ?rel ?theme 
+}
+INSERT {
+	?s dcat:theme ?edp .
+	?s dcterms:subject ?theme 
+}
+WHERE { 	
+	?s ?rel ?theme .
+	?edp skos:narrowMatch ?theme
+	VALUES ?rel { dcterms:subject dcat:theme }
+	FILTER (STRSTARTS(STR(?theme), "http://www.eionet.europa.eu") || STRSTARTS(STR(?theme), "http://inspire.ec.europa.eu"))
+	FILTER (STRSTARTS(STR(?edp), "http://publications.europa.eu"))
+}

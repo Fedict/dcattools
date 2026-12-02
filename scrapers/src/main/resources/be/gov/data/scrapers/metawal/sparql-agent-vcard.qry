@@ -1,0 +1,23 @@
+# Use FOAF to describe agent instead of vCard
+
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+
+DELETE  {
+	?s a vcard:Organization .
+	?s vcard:hasEmail ?mbox .
+	?s vcard:org ?org .
+	?org vcard:organisation-name ?name
+}
+INSERT {
+	?s a foaf:Organization .
+	?s foaf:name ?name .
+	?s foaf:mbox ?mbox 
+}
+WHERE {	
+	?s a foaf:Agent .
+	?s a vcard:Organization .
+	OPTIONAL { ?s vcard:hasEmail ?mbox }
+	OPTIONAL { ?s vcard:org ?org .
+				?org vcard:organisation-name ?name }
+}

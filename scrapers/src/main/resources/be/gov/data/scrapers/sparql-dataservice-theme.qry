@@ -1,0 +1,17 @@
+# Use themes and keywords from dataset on dataservice
+
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+INSERT {
+	?s dcat:theme ?theme .
+	?s dcterms:subject ?subj .
+	?s dcat:keyword ?kw
+}
+WHERE {
+	?s a dcat:DataService .
+	?s dcat:servesDataset ?d .
+	?d dcat:theme ?theme .
+	OPTIONAL { ?d dcat:keyword ?kw }
+	OPTIONAL { ?d dcterms:subject ?subj }
+}

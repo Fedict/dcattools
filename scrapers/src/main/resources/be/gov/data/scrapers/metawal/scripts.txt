@@ -1,6 +1,7 @@
 # extra queries to be executed and data to be loaded
 metawal/sparql-fix-source.qry
 metawal/sparql-fix-contactname.qry
+metawal/sparql-agent-vcard.qry
 metawal/data-publ-contact.ttl
 metawal/sparql-default-contact.qry
 metawal/sparql-default-publisher.qry
@@ -14,7 +15,10 @@ metawal/sparql-map-media.qry
 sparql-clear-skos.qry
 metawal/sparql-url-brackets.qry
 metawal/sparql-url-doublehash.qry
+data-themes-gemet.ttl
+sparql-map-theme-inspire.qry
 sparql-theme-subject.qry
+sparql-dataservice-theme.qry
 metawal/sparql-fix-language.qry
 metawal/sparql-remove-icons.qry
 data-frequency.ttl

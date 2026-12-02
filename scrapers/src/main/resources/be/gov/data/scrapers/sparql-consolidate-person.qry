@@ -3,14 +3,14 @@
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 
 DELETE  {
-	?s ?rel ?org .
-	?org a foaf:Person .
-	?org foaf:name ?name .
-	?org foaf:mbox ?mbox .
-	?org ?p ?o 
+	?org ?rel ?s .
+	?s a foaf:Person .
+	?s foaf:name ?name .
+	?s foaf:mbox ?mbox .
+	?s ?p ?o 
 }
 INSERT {
-	?s ?rel ?uri .
+	?org ?rel ?uri .
 	?uri a foaf:Agent .
 	?uri a foaf:Person .
 	?uri foaf:name ?name .
@@ -18,11 +18,11 @@ INSERT {
 	?uri ?p ?o 
 }
 WHERE { 
-	?s ?rel ?org .
-	?org a foaf:Person .
-	?org foaf:name ?name .
-	?org foaf:mbox ?mbox .
-	OPTIONAL { ?org ?p ?o }
+	?org ?rel ?s .
+	?s a foaf:Person .
+	?s foaf:name ?name .
+	OPTIONAL { ?s foaf:mbox ?mbox }
+	OPTIONAL { ?s ?p ?o }
 	BIND (IRI(
 			CONCAT("http://data.gov.be/.well-known/genid/person/", 
 				SHA1(
@@ -34,5 +34,5 @@ WHERE {
 			) 
 		) AS ?uri )
 	FILTER (LANG(?name) = "")
-	FILTER (CONTAINS(STR(?org), "well-known/genid/") && !CONTAINS(STR(?org), "well-known/genid/person/"))
+	FILTER (CONTAINS(STR(?s), "well-known/genid/") && !CONTAINS(STR(?s), "well-known/genid/person/"))
 }

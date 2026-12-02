@@ -83,6 +83,7 @@
 <http://publications.europa.eu/resource/authority/data-theme/ENER>
     skos:narrowMatch gemet:15271,   # renewable energy
                      gemet:2599,    # electric line
+					 gemet:2741,	# energy source
                      gemet:1784,	# cooling tower
                      gemet:6270,    # pipeline
                      gemet:4910,	# solar power station
