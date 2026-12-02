@@ -13,6 +13,14 @@
 	skos:altLabel <https://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CGU.pdf>,
 				<http://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CGU.pdf> .
 
+<http://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CGU-TypeC>
+	skos:prefLabel "Service Public Wallonie - Conditions générales d'utilisation des données géographiques numériques Type C" ;
+	skos:altLabel <https://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CPU-TypeC.pdf> .
+
+<http://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CGU-TypeA>
+	skos:prefLabel "Service Public Wallonie - Conditions générales d'utilisation des données géographiques numériques Type A" ;
+	skos:altLabel <https://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CPU-TypeA.pdf> .
+
 <http://geoportail.wallonie.be/files/documents/ConditionsSPW/LicServicesSPW>
 	skos:prefLabel "Service Public Wallonie - Conditions d'accès et d'utilisation des services web géographiques de visualisation" ;
 	skos:altLabel <https://geoportail.wallonie.be/files/documents/ConditionsSPW/LicServicesSPW.pdf>,

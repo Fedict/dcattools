@@ -1,4 +1,6 @@
 # extra queries to be executed and data to be loaded
+data-license.ttl
+sparql-map-license.qry
 metawal/sparql-fix-source.qry
 metawal/sparql-fix-contactname.qry
 metawal/sparql-agent-vcard.qry
