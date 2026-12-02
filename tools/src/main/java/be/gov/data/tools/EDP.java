@@ -275,6 +275,12 @@ public class EDP {
 					IRI contact = (IRI) v;
 					w.writeStartElement("dcat:contactPoint");
 					w.writeStartElement("vcard:Kind");
+					
+					if (con.hasStatement(contact, RDF.TYPE, VCARD4.INDIVIDUAL, false)) {
+						writeType(w, con, contact, VCARD4.INDIVIDUAL);
+					} else {
+						writeType(w, con, contact, VCARD4.ORGANIZATION);
+					}
 					writeLiterals(w, con, contact, VCARD4.FN, "vcard:fn");				
 					writeLiterals(w, con, contact, VCARD4.ORGANIZATION_NAME, "vcard:hasOrganizationName");
 					writeLiterals(w, con, contact, VCARD4.HAS_ORGANIZATION_NAME, "vcard:hasOrganizationName");
