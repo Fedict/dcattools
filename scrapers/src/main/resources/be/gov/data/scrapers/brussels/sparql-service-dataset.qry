@@ -1,0 +1,18 @@
+# Remove placeholder accessService if dataset is served by a fully described service
+
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+DELETE {
+	?dist dcat:accessService ?s2 .
+	?s2 ?p ?o 
+}
+WHERE {	
+	?s a dcat:DataService .
+	?s dcterms:identifier ?id .
+	?s dcat:servesDataset ?d .
+	?d dcat:distribution ?dist .
+	?dist dcat:accessService ?s2 .
+	?s2 ?p ?o
+	FILTER NOT EXISTS { ?s2 dcterms:identifier ?id2 }
+}

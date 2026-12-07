@@ -24,6 +24,7 @@ brussels/sparql-remove-orgs.qry
 brussels/sparql-fix-member.qry
 sparql-record-contact.qry
 sparql-conforms-legislation.qry
+sparql-conforms-eli.qry
 data-themes-inspire.ttl
 data-themes-gemet.ttl
 sparql-map-theme-inspire.qry
@@ -53,6 +54,7 @@ data-license.ttl
 brussels/sparql-access-downloadurl.qry
 brussels/sparql-landingpage-page.qry
 brussels/sparql-record-landingpage.qry
+brussels/sparql-service-dataset.qry
 sparql-dist-accessurl.qry
 sparql-remove-catalogrecord.qry
 sparql-remove-catalog.qry
