@@ -59,14 +59,15 @@ public class GeonetMetawal extends Dcat {
 			if (content.contains("<!--Error occurred")) {
 				LOG.warn("Error in {}", url);
 			}
-			content = content.replaceAll("<csw:[^>]+>", "")
+			String res = content.replaceAll("<csw:[^>]+>", "")
 							.replaceAll("</csw:[^>]+>", "")
 							.replaceAll("<!--[^>]+>", "")
-							.replaceAll("</rdf:RDF>[^<]*<rdf:RDF [^>]+>", "")
-							.replaceAll("</rdf:Description>[^<]*<rdf:RDF [^>]+>", "</rdf:Description>");
+							.replaceAll("</rdf:RDF>[^<]+<rdf:RDF [^>]+>", "")
+							.replaceAll("<rdf:RDF [^>]+/>", "")
+							.replaceAll("</rdf:Description>[^<]+<rdf:RDF [^>]+>", "</rdf:Description>");
 			//			.replaceAll(">\\w[^>]+</foaf:Document>", "/>");
 			
-			try (InputStream in = new ByteArrayInputStream(content.getBytes(StandardCharsets.UTF_8))) {
+			try (InputStream in = new ByteArrayInputStream(res.getBytes(StandardCharsets.UTF_8))) {
 				store.add(in, RDFFormat.RDFXML);
 			} catch (RDFParseException | IOException ex) {
 				if (ex.getMessage().contains("Premature end")) {
