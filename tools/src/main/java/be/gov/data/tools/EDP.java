@@ -874,6 +874,7 @@ public class EDP {
 		writeReferences(w, con, uri, GeoDCATAP.topicCategory, "geodcatap:topicCategory");
 		
 		if (cl.equals("dcat:DataService")) {
+			writeReferences(w, con, uri, DCTERMS.LICENSE, "dct:license");
 			writeReferences(w, con, uri, GeoDCATAP.serviceCategory, "geodcatap:serviceCategory");
 			writeReferences(w, con, uri, GeoDCATAP.serviceProtocol, "geodcatap:serviceProtocol");
 			writeReferences(w, con, uri, GeoDCATAP.serviceType, "geodcatap:serviceType");
