@@ -10,7 +10,8 @@ DELETE {
 }
 INSERT {
 	?s dcat:hvdCategory ?h .
-	?d dcat:theme ?t .
+	?s dcat:theme ?t .
+	?s dcterms:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> .
 	?s dcterms:identifier "statbel-opendata-hvd-api" .
 	?s dcat:endpointURL <https://opendata-api.statbel.fgov.be> .
 	?s dcat:endpointDescription <https://opendata-api.statbel.fgov.be/>
