@@ -9,6 +9,7 @@ sparql-available.qry
 sparql-clear-skos.qry
 sparql-dataset-stat.qry
 statbelopen/sparql-duplicate-temporal.qry
+statbelopen/sparql-fix-dataservice.qry
 data-shacl-hvdcat-support.ttl
 data-shacl-support.ttl
 sparql-shacl-classes.qry

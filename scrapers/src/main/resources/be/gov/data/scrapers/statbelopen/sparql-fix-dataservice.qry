@@ -1,0 +1,25 @@
+# Fix missing properties on dataservice
+
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+DELETE {
+	?s dcat:theme ?h .
+	?s dcat:themeTaxonomy ?x .
+	?s dcat:endpointURL <https://opendata-api.statbel.fgov.be/> 
+}
+INSERT {
+	?s dcat:hvdCategory ?h .
+	?d dcat:theme ?t .
+	?s dcterms:identifier "statbel-opendata-hvd-api" .
+	?s dcat:endpointURL <https://opendata-api.statbel.fgov.be> .
+	?s dcat:endpointDescription <https://opendata-api.statbel.fgov.be/>
+}
+WHERE {
+	?s a dcat:DataService .
+	?s dcat:theme ?h .
+	?s dcat:themeTaxonomy ?x .
+	?s dcat:servesDataset ?d .
+	?d dcat:theme ?t
+	FILTER (STRSTARTS(STR(?h), "http://data.europa.eu/bna/"))
+}
