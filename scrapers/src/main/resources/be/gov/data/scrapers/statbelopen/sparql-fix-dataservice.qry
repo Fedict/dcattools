@@ -1,6 +1,7 @@
 # Fix missing properties on dataservice
 
 PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 
 DELETE {
@@ -9,7 +10,7 @@ DELETE {
 	?s dcat:endpointURL <https://opendata-api.statbel.fgov.be/> 
 }
 INSERT {
-	?s dcat:hvdCategory ?h .
+	?s dcatap:hvdCategory ?h .
 	?s dcat:theme ?t .
 	?s dcterms:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> .
 	?s dcterms:identifier "statbel-opendata-hvd-api" .
