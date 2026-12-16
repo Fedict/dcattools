@@ -7,16 +7,16 @@ DELETE {
 	?s dcterms:temporal ?t2 .
 	?t2 a dcterms:PeriodOfTime .
 	?t2 dcat:startDate ?start .
-	?t2 dcat:enDate ?end
+	?t2 dcat:endDate ?end
 }
 WHERE {
 	?s dcterms:temporal ?t1 .
 	?t1 a dcterms:PeriodOfTime .
 	?t1 dcat:startDate ?start .
-	?t1 dcat:enDate ?end .
+	?t1 dcat:endDate ?end .
 	?s dcterms:temporal ?t2 .
 	?t2 a dcterms:PeriodOfTime .
 	?t2 dcat:startDate ?start .
-	?t2 dcat:enDate ?end .
+	?t2 dcat:endDate ?end .
 	FILTER (?t1 != ?t2)
 }
