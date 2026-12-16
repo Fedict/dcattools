@@ -7,6 +7,7 @@ PREFIX dcterms: <http://purl.org/dc/terms/>
 DELETE {
 	?s dcat:theme ?h .
 	?s dcat:themeTaxonomy ?x .
+	?s dcterms:license ?lic .
 	?s dcat:endpointURL <https://opendata-api.statbel.fgov.be/> 
 }
 INSERT {
@@ -23,5 +24,6 @@ WHERE {
 	?s dcat:themeTaxonomy ?x .
 	?s dcat:servesDataset ?d .
 	?d dcat:theme ?t
+	OPTIONAL { ?s dcterms:license ?lic }
 	FILTER (STRSTARTS(STR(?h), "http://data.europa.eu/bna/"))
 }
