@@ -1,0 +1,22 @@
+# Remove duplicate start/end date
+
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+DELETE {
+	?s dcterms:temporal ?t2 .
+	?t2 a dcterms:PeriodOfTime .
+	?t2 dcat:startDate ?start .
+	?t2 dcat:enDate ?end
+}
+WHERE {
+	?s dcterms:temporal ?t1 .
+	?t1 a dcterms:PeriodOfTime .
+	?t1 dcat:startDate ?start .
+	?t1 dcat:enDate ?end .
+	?s dcterms:temporal ?t2 .
+	?t2 a dcterms:PeriodOfTime .
+	?t2 dcat:startDate ?start .
+	?t2 dcat:enDate ?end .
+	FILTER (?t1 != ?t2)
+}

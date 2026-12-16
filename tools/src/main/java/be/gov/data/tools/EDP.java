@@ -962,14 +962,17 @@ public class EDP {
 			while (res.hasNext()) {
 				IRI subj = (IRI) res.next().getSubject();
 				if (!hasProperty(con, subj, DCTERMS.IDENTIFIER)) {
+					LOG.warn("Incomplete, not identifier for {}, skipping", subj);
 					incomplete++;
 					continue;
 				}
 				if (!isUnique(con, subj)) {
+					LOG.warn("Duplicate {}, skipping", subj);
 					duplicates++;
 					continue;
 				}
 				if (!hasProperty(con, subj, DCTERMS.TITLE)) {
+					LOG.warn("No title for {}, skipping", subj);
 					incomplete++;
 					continue;
 				}
